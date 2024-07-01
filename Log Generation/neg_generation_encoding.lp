@@ -18,6 +18,7 @@ unsat :- template(K,_), not sat(K).
 :- #count{T:trace(a,T)} > t/2.
 :- #count{T:trace(b,T)} > t/2.
 :- #count{T:trace(b,T)} > 4.
+:- trace(b,T),trace(b,T+1),trace(b,T+2).
 :- #count{T:trace(c,T)} > t/2.
 :- #count{T:trace(d,T)} > t/2.
 :- #count{T:trace(e,T)} > t/2.

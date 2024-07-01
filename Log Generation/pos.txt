@@ -1,0 +1,550 @@
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,6) trace(c,5) trace(b,4) trace(a,2) trace(a,3)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,5) trace(e,6) trace(d,2) trace(d,3) trace(d,4)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,5) trace(d,3) trace(d,4) trace(d,6)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,5) trace(e,6) trace(d,2) trace(d,3) trace(d,4)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(c,4) trace(c,5) trace(c,6) trace(b,2) trace(a,3)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,6) trace(c,5) trace(c,7) trace(b,4) trace(a,3)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,3) trace(e,7) trace(c,2) trace(c,4) trace(c,6) trace(a,5)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,5) trace(e,6) trace(c,1) trace(c,7) trace(b,4) trace(a,3)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,3) trace(e,6) trace(c,4) trace(c,5) trace(c,7) trace(b,1)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,6) trace(e,7) trace(c,2) trace(c,3) trace(c,5) trace(b,1) trace(b,4)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,5) trace(e,6) trace(e,7) trace(e,8) trace(d,1) trace(d,2) trace(d,3) trace(d,4)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,6) trace(e,7) trace(c,1) trace(c,2) trace(c,4) trace(c,8) trace(b,3) trace(b,5)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,6) trace(c,1) trace(c,3) trace(c,4) trace(c,8) trace(b,2) trace(b,5) trace(a,7)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,5) trace(e,7) trace(c,4) trace(c,8) trace(b,6) trace(a,2) trace(a,3)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,3) trace(e,4) trace(e,8) trace(d,1) trace(d,5) trace(d,6) trace(d,7)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,7) trace(c,4) trace(c,5) trace(c,6) trace(c,9) trace(b,3) trace(a,2) trace(a,8)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,5) trace(e,7) trace(e,8) trace(c,9) trace(b,1) trace(a,3) trace(a,4) trace(a,6)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,5) trace(e,8) trace(e,9) trace(c,1) trace(c,4) trace(c,6) trace(c,7) trace(a,3)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,3) trace(e,4) trace(c,9) trace(b,7) trace(a,2) trace(a,5) trace(a,6) trace(a,8)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(c,2) trace(c,3) trace(c,4) trace(c,9) trace(b,5) trace(a,6) trace(a,7) trace(a,8)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,5) trace(e,6) trace(c,9) trace(c,10) trace(b,1) trace(a,3) trace(a,4) trace(a,7) trace(a,8)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,3) trace(e,6) trace(e,7) trace(e,8) trace(e,10) trace(d,1) trace(d,2) trace(d,4) trace(d,5) trace(d,9)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(c,4) trace(c,5) trace(c,6) trace(c,8) trace(c,10) trace(a,2) trace(a,3) trace(a,7) trace(a,9)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,4) trace(e,5) trace(e,6) trace(e,10) trace(c,9) trace(b,2) trace(a,3) trace(a,7) trace(a,8)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,3) trace(e,5) trace(e,6) trace(d,4) trace(d,7) trace(d,8) trace(d,9) trace(d,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,4) trace(e,5) trace(e,9) trace(c,3) trace(c,6) trace(c,7) trace(c,8) trace(c,11) trace(a,2) trace(a,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,7) trace(e,9) trace(c,11) trace(b,8) trace(a,3) trace(a,4) trace(a,5) trace(a,6) trace(a,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,11) trace(c,5) trace(c,7) trace(c,8) trace(c,10) trace(b,3) trace(b,6) trace(b,9) trace(a,4)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,5) trace(e,7) trace(c,3) trace(c,4) trace(c,6) trace(c,11) trace(b,8) trace(a,9) trace(a,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.003s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.003s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,4) trace(e,8) trace(e,10) trace(c,1) trace(c,3) trace(c,11) trace(b,2) trace(b,6) trace(a,5) trace(a,7) trace(a,9)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,3) trace(e,5) trace(e,9) trace(e,11) trace(c,12) trace(a,4) trace(a,6) trace(a,7) trace(a,8) trace(a,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,8) trace(e,11) trace(c,1) trace(c,2) trace(c,4) trace(c,6) trace(c,9) trace(c,12) trace(b,3) trace(b,5) trace(b,7) trace(b,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,3) trace(e,4) trace(e,6) trace(e,12) trace(d,5) trace(d,7) trace(d,8) trace(d,9) trace(d,10) trace(d,11)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,8) trace(e,9) trace(c,1) trace(c,2) trace(c,3) trace(c,5) trace(c,6) trace(c,12) trace(b,4) trace(b,7) trace(a,10) trace(a,11)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,7) trace(e,8) trace(e,9) trace(e,10) trace(e,11) trace(e,12) trace(d,1) trace(d,2) trace(d,3) trace(d,4) trace(d,5) trace(d,6)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,4) trace(e,5) trace(e,8) trace(e,12) trace(e,13) trace(c,11) trace(b,9) trace(a,2) trace(a,3) trace(a,6) trace(a,7) trace(a,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,7) trace(e,10) trace(e,13) trace(c,1) trace(c,2) trace(c,3) trace(c,4) trace(c,6) trace(c,12) trace(b,5) trace(b,11) trace(a,8) trace(a,9)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,6) trace(e,7) trace(e,12) trace(c,1) trace(c,2) trace(c,3) trace(c,4) trace(c,5) trace(c,13) trace(b,9) trace(a,8) trace(a,10) trace(a,11)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,4) trace(e,6) trace(e,7) trace(e,11) trace(e,12) trace(c,5) trace(c,13) trace(b,1) trace(b,8) trace(a,3) trace(a,9) trace(a,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,3) trace(e,8) trace(e,10) trace(e,11) trace(c,13) trace(b,12) trace(a,2) trace(a,4) trace(a,5) trace(a,6) trace(a,7) trace(a,9)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,8) trace(e,9) trace(e,10) trace(e,11) trace(e,12) trace(e,13) trace(e,14) trace(d,1) trace(d,2) trace(d,3) trace(d,4) trace(d,5) trace(d,6) trace(d,7)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.006s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.006s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,2) trace(e,4) trace(e,5) trace(e,6) trace(e,13) trace(e,14) trace(c,7) trace(c,12) trace(b,1) trace(b,9) trace(a,3) trace(a,8) trace(a,10) trace(a,11)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.007s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.007s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,8) trace(e,10) trace(e,11) trace(e,12) trace(c,2) trace(c,5) trace(c,7) trace(c,14) trace(b,4) trace(b,6) trace(b,13) trace(a,3) trace(a,9)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,3) trace(e,12) trace(e,14) trace(c,2) trace(c,4) trace(c,5) trace(c,7) trace(c,8) trace(c,11) trace(c,13) trace(b,1) trace(a,6) trace(a,9) trace(a,10)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.004s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.004s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,4) trace(e,13) trace(c,6) trace(c,14) trace(b,11) trace(a,3) trace(a,5) trace(a,7) trace(a,8) trace(a,9) trace(a,10) trace(a,12)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.006s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.006s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,5) trace(e,9) trace(c,1) trace(c,3) trace(c,6) trace(c,7) trace(c,8) trace(c,13) trace(c,15) trace(b,2) trace(b,4) trace(b,14) trace(a,10) trace(a,11) trace(a,12)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.007s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.007s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,4) trace(e,7) trace(e,12) trace(e,15) trace(c,3) trace(c,10) trace(c,14) trace(b,2) trace(b,6) trace(b,11) trace(a,5) trace(a,8) trace(a,9) trace(a,13)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.006s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.006s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,4) trace(e,8) trace(e,9) trace(e,14) trace(c,10) trace(c,11) trace(c,15) trace(b,3) trace(b,13) trace(a,2) trace(a,5) trace(a,6) trace(a,7) trace(a,12)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.008s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.008s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,3) trace(e,7) trace(e,8) trace(e,15) trace(c,6) trace(c,10) trace(c,12) trace(c,14) trace(b,4) trace(b,9) trace(b,13) trace(a,2) trace(a,5) trace(a,11)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.007s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.007s
+clingo version 5.7.1
+Reading from generation_encoding.lp ...
+Solving...
+Answer: 1
+trace(e,1) trace(e,2) trace(e,9) trace(e,11) trace(c,8) trace(c,14) trace(c,15) trace(b,10) trace(a,3) trace(a,4) trace(a,5) trace(a,6) trace(a,7) trace(a,12) trace(a,13)
+SATISFIABLE
+
+Models       : 1+
+Calls        : 1
+Time         : 0.005s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)
+CPU Time     : 0.005s

@@ -14,6 +14,14 @@ sat(K) :- cur_state(K,S,t), template(K,Name), accepting(Name,S).
 
 :- template(K,_), not  sat(K).
 
+
+:- #count{T:trace(a,T)} > t/2.
+:- #count{T:trace(b,T)} > t/2.
+:- #count{T:trace(c,T)} > t/2.
+:- #count{T:trace(d,T)} > t/2.
+:- #count{T:trace(e,T)} > t/2.
+
+
 %#show .
 #show trace/2.
 
