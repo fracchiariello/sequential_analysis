@@ -1,0 +1,10 @@
+activity a
+activity b
+activity c
+activity d
+activity e
+Exclusive Choice[c, d] | | |
+Response[a, c] | | |
+Responded Existence[a, e] | | |
+Precedence[e, a] | | |
+Alternate Response[b, c] | | |

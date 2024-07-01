@@ -1,0 +1,6 @@
+F(c|d) & !(F(c)&F(d))
+G(a -> F(c))
+F(a) -> F(e)
+(!a U e) | G(!a)
+G(b -> X(!b U c))
+
